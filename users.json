@@ -1,0 +1,24 @@
+{
+    "admin": "admin123",
+    "user1": "password123",
+    "shafiyashaik9966@gmail.com": {
+        "name": "shafiya shaik",
+        "phone": "",
+        "password": "1210523d9f9367efeb285788a7e98bcfe6d6fb82ff5b77f2ed02a886f4b0d8cb"
+    },
+    "shaikshafiya0914@gmail.com": {
+        "name": "Shafiya1231",
+        "phone": "09550235962",
+        "password": "bfc8b83748bf9d174e8e5edf42a7fd527702e91636af4c01992c936130e0ff92"
+    },
+    "shaikshafiya04@gmail.com": {
+        "name": "shafi",
+        "phone": "",
+        "password": "953cc5d3e3ff0204321c0f6db4bcf627838c05c5e97b6d42bd3ce5887e819659"
+    },
+    "harika@gmail.com": {
+        "name": "Harika",
+        "phone": "8978098766",
+        "password": "6a85e21a8a18f8a276ad72c8fb6ee16cae8184a384af7934503c75a4eecdf4d7"
+    }
+}
