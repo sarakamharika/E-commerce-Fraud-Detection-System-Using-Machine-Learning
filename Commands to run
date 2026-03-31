@@ -1,0 +1,5 @@
+pip install requirements.txt
+cd notebooks
+python retrain.ipynb
+cd ..
+streamlit run app.py (or) python -m streamlit run app.py
